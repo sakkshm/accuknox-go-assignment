@@ -1,0 +1,10 @@
+bin/
+/bpf/
+ps1-xdp-drop/ps1
+ps2-process-filter/ps2
+ps3-go-concurrency/ps3
+*_bpfeb.go
+*_bpfeb.o
+*_bpfel.go
+*_bpfel.o
+
